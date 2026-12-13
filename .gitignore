@@ -1,0 +1,4 @@
+node_modules/
+.env
+data/rooms.json
+data/rooms.json.tmp
