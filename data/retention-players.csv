@@ -1,0 +1,514 @@
+Player name,Country,Capped/Uncapped,Player Type,Batting Position,Batting Hand,Bowling Hand,Bowling Type,Base Price,Last Team they played for,Player Pool,Auction Set
+Hardik Pandya,India,Capped,All-Rounder,Middle Order,Right Hand,Right Arm,Right Arm Medium Fast,2 Crore,MI,Marquee,M1
+Jasprit Bumrah,India,Capped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast Medium,2 Crore,MI,Marquee,M1
+MS Dhoni,India,Capped,Wicket-Keeper Batsman,Middle Order,Right Hand,N/A,N/A,2 Crore,CSK,Marquee,M1
+Rishabh Pant,India,Capped,Wicket-Keeper Batsman,Middle Order,Left Hand,N/A,N/A,2 Crore,LSG,Marquee,M1
+Rohit Sharma,India,Capped,Batsman,Top Order,Right Hand,N/A,N/A,2 Crore,MI,Marquee,M1
+Shreyas Iyer,India,Capped,Batsman,Top Order,Right Hand,N/A,N/A,2 Crore,PBKS,Marquee,M1
+Virat Kohli,India,Capped,Batsman,Top Order,Right Hand,N/A,N/A,2 Crore,RCB,Marquee,M1
+David Warner,Australia,Capped,Batsman,Top Order,Left Hand,N/A,N/A,2 Crore,DC,Marquee,M2
+Faf du Plessis,South Africa,Capped,Batsman,Top Order,Right Hand,N/A,N/A,2 Crore,DC,Marquee,M2
+Glenn Maxwell,Australia,Capped,All-Rounder,Middle Order,Right Hand,Right Arm,Right Arm Off Spin,2 Crore,PBKS,Marquee,M2
+Jos Buttler,England,Capped,Wicket-Keeper Batsman,Top Order,Right Hand,N/A,N/A,2 Crore,GT,Marquee,M2
+KL Rahul,India,Capped,Wicket-Keeper Batsman,Top Order,Right Hand,N/A,N/A,2 Crore,DC,Marquee,M2
+Pat Cummins,Australia,Capped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast,2 Crore,SRH,Marquee,M2
+Rashid Khan,Afghanistan,Capped,Bowler,N/A,Right Hand,Right Arm,Right Arm Leg Spin,2 Crore,GT,Marquee,M2
+Shubman Gill,India,Capped,Batsman,Top Order,Right Hand,N/A,N/A,2 Crore,GT,Marquee,M2
+Suryakumar Yadav,India,Capped,Batsman,Middle Order,Right Hand,N/A,N/A,2 Crore,MI,Marquee,M2
+AB de Villiers,South Africa,Capped,Batsman,Middle Order,Right Hand,N/A,N/A,2 Crore,RCB,Legends,Legends
+Adam Gilchrist,Australia,Capped,Wicket-Keeper Batsman,Top Order,Left Hand,N/A,N/A,2 Crore,PBKS,Legends,Legends
+Ambati Rayudu,India,Capped,Batsman,Middle Order,Right Hand,N/A,N/A,2 Crore,CSK,Legends,Legends
+Ben Cutting,Australia,Capped,All-Rounder,Lower Order,Right Hand,Right Arm,Right Arm Fast Medium,2 Crore,MI,Legends,Legends
+Brendon McCullum,New Zealand,Capped,Wicket-Keeper Batsman,Top Order,Right Hand,N/A,N/A,2 Crore,RCB,Legends,Legends
+Brett Lee,Australia,Capped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast,2 Crore,KKR,Legends,Legends
+Chris Gayle,West Indies,Capped,Batsman,Top Order,Left Hand,N/A,N/A,2 Crore,PBKS,Legends,Legends
+Dale Steyn,South Africa,Capped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast,2 Crore,RCB,Legends,Legends
+Darren Sammy,West Indies,Capped,All-Rounder,Lower Order,Right Hand,Right Arm,Right Arm Medium Fast,2 Crore,RCB,Legends,Legends
+Dwayne Bravo,West Indies,Capped,All-Rounder,Lower Order,Right Hand,Right Arm,Right Arm Medium Fast,2 Crore,CSK,Legends,Legends
+Gautam Gambhir,India,Capped,Batsman,Top Order,Left Hand,N/A,N/A,2 Crore,DC,Legends,Legends
+Glenn McGrath,Australia,Capped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast Medium,2 Crore,DC,Legends,Legends
+Graeme Smith,South Africa,Capped,Batsman,Top Order,Left Hand,N/A,N/A,2 Crore,PWI,Legends,Legends
+Harbhajan Singh,India,Capped,Bowler,N/A,Right Hand,Right Arm,Right Arm Off Spin,2 Crore,KKR,Legends,Legends
+Irfan Pathan,India,Capped,All-Rounder,Lower Order,Left Hand,Left Arm,Left Arm Medium Fast,2 Crore,GL,Legends,Legends
+James Faulkner,Australia,Capped,All-Rounder,Lower Order,Right Hand,Left Arm,Left Arm Fast Medium,2 Crore,GL,Legends,Legends
+Kieron Pollard,West Indies,Capped,All-Rounder,Middle Order,Right Hand,Right Arm,Right Arm Medium Fast,2 Crore,MI,Legends,Legends
+Kumar Sangakkara,Sri Lanka,Capped,Wicket-Keeper Batsman,Top Order,Left Hand,N/A,N/A,2 Crore,SRH,Legends,Legends
+Lasith Malinga,Sri Lanka,Capped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast,2 Crore,MI,Legends,Legends
+Malcolm Marshall,West Indies,Capped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast,2 Crore,N/A,Legends,Legends
+Mitchell Johnson,Australia,Capped,Bowler,N/A,Left Hand,Left Arm,Left Arm Fast,2 Crore,KKR,Legends,Legends
+Navjot Singh Sidhu,India,Capped,Batsman,Top Order,Right Hand,N/A,N/A,2 Crore,N/A,Legends,Legends
+Ravi Shastri,India,Capped,All-Rounder,Middle Order,Right Hand,Left Arm,Left Arm Slow Orthodox,2 Crore,N/A,Legends,Legends
+S. Sreesanth,India,Capped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast Medium,2 Crore,RR,Legends,Legends
+Sachin Tendulkar,India,Capped,Batsman,Top Order,Right Hand,N/A,N/A,2 Crore,MI,Legends,Legends
+Shane Warne,Australia,Capped,Bowler,N/A,Right Hand,Right Arm,Right Arm Leg Spin,2 Crore,RR,Legends,Legends
+Shane Watson,Australia,Capped,All-Rounder,Top Order,Right Hand,Right Arm,Right Arm Fast Medium,2 Crore,CSK,Legends,Legends
+Suresh Raina,India,Capped,All-Rounder,Top Order,Left Hand,Right Arm,Right Arm Off Spin,2 Crore,CSK,Legends,Legends
+VVS Laxman,India,Capped,Batsman,Middle Order,Right Hand,N/A,N/A,2 Crore,KTK,Legends,Legends
+Virender Sehwag,India,Capped,Batsman,Top Order,Right Hand,N/A,N/A,2 Crore,PBKS,Legends,Legends
+Viv Richards,West Indies,Capped,Batsman,Middle Order,Right Hand,N/A,N/A,2 Crore,N/A,Legends,Legends
+Yuvraj Singh,India,Capped,All-Rounder,Middle Order,Left Hand,Left Arm,Left Arm Slow Orthodox,2 Crore,MI,Legends,Legends
+Zaheer Khan,India,Capped,Bowler,N/A,Right Hand,Left Arm,Left Arm Fast Medium,2 Crore,DC,Legends,Legends
+Jacob Bethell,England,Capped,All-Rounder,Middle Order,Left Hand,Left Arm,Left Arm Slow Orthodox,1.25 Crore,RCB,Capped Batters,BA1
+Kane Williamson,New Zealand,Capped,Batsman,Top Order,Right Hand,N/A,N/A,2 Crore,GT,Capped Batters,BA1
+Rajat Patidar,India,Capped,Batsman,Middle Order,Right Hand,N/A,N/A,2 Crore,RCB,Capped Batters,BA1
+Rinku Singh,India,Capped,Batsman,Middle Order,Left Hand,N/A,N/A,2 Crore,KKR,Capped Batters,BA1
+Ruturaj Gaikwad,India,Capped,Batsman,Top Order,Right Hand,N/A,N/A,2 Crore,CSK,Capped Batters,BA1
+Sai Sudharsan,India,Capped,Batsman,Top Order,Left Hand,N/A,N/A,2 Crore,GT,Capped Batters,BA1
+Steve Smith,Australia,Capped,Batsman,Top Order,Right Hand,N/A,N/A,2 Crore,DC,Capped Batters,BA1
+Tilak Varma,India,Capped,Batsman,Middle Order,Left Hand,N/A,N/A,2 Crore,MI,Capped Batters,BA1
+Travis Head,Australia,Capped,Batsman,Top Order,Left Hand,N/A,N/A,2 Crore,SRH,Capped Batters,BA1
+Tristan Stubbs,South Africa,Capped,Batsman,Middle Order,Right Hand,N/A,N/A,2 Crore,DC,Capped Batters,BA1
+Yashasvi Jaiswal,India,Capped,Batsman,Top Order,Left Hand,N/A,N/A,2 Crore,RR,Capped Batters,BA1
+Abhishek Sharma,India,Capped,All-Rounder,Top Order,Left Hand,Left Arm,Left Arm Slow Orthodox,2 Crore,SRH,Capped All-Rounders,AL1
+Andre Russell,West Indies,Capped,All-Rounder,Middle Order,Right Hand,Right Arm,Right Arm Fast,2 Crore,KKR,Capped All-Rounders,AL1
+Axar Patel,India,Capped,All-Rounder,Middle Order,Left Hand,Left Arm,Left Arm Slow Orthodox,2 Crore,DC,Capped All-Rounders,AL1
+Cameron Green,Australia,Capped,All-Rounder,Top Order,Right Hand,Right Arm,Right Arm Fast Medium,2 Crore,KKR,Capped All-Rounders,AL1
+Marco Jansen,South Africa,Capped,All-Rounder,Lower Order,Right Hand,Left Arm,Left Arm Fast Medium,1.25 Crore,PBKS,Capped All-Rounders,AL1
+Marcus Stoinis,Australia,Capped,All-Rounder,Middle Order,Right Hand,Right Arm,Right Arm Medium Fast,2 Crore,PBKS,Capped All-Rounders,AL1
+Ravindra Jadeja,India,Capped,All-Rounder,Middle Order,Left Hand,Left Arm,Left Arm Slow Orthodox,2 Crore,RR,Capped All-Rounders,AL1
+Riyan Parag,India,Capped,All-Rounder,Middle Order,Right Hand,Right Arm,Right Arm Leg Spin,2 Crore,RR,Capped All-Rounders,AL1
+Shivam Dube,India,Capped,All-Rounder,Middle Order,Left Hand,Right Arm,Right Arm Medium Fast,2 Crore,CSK,Capped All-Rounders,AL1
+Sunil Narine,West Indies,Capped,All-Rounder,Top Order,Left Hand,Right Arm,Right Arm Off Spin,2 Crore,KKR,Capped All-Rounders,AL1
+Dhruv Jurel,India,Capped,Wicket-Keeper Batsman,Middle Order,Right Hand,N/A,N/A,2 Crore,RR,Capped Wicket-Keepers,WK1
+Heinrich Klaasen,South Africa,Capped,Wicket-Keeper Batsman,Middle Order,Right Hand,N/A,N/A,2 Crore,SRH,Capped Wicket-Keepers,WK1
+Ishan Kishan,India,Capped,Wicket-Keeper Batsman,Top Order,Left Hand,N/A,N/A,2 Crore,SRH,Capped Wicket-Keepers,WK1
+Jonny Bairstow,England,Capped,Wicket-Keeper Batsman,Top Order,Right Hand,N/A,N/A,1 Crore,MI,Capped Wicket-Keepers,WK1
+Josh Inglis,Australia,Capped,Wicket-Keeper Batsman,Top Order,Right Hand,N/A,N/A,2 Crore,LSG,Capped Wicket-Keepers,WK1
+Nicholas Pooran,West Indies,Capped,Wicket-Keeper Batsman,Middle Order,Left Hand,N/A,N/A,2 Crore,LSG,Capped Wicket-Keepers,WK1
+Phil Salt,England,Capped,Wicket-Keeper Batsman,Top Order,Right Hand,N/A,N/A,2 Crore,RCB,Capped Wicket-Keepers,WK1
+Sanju Samson,India,Capped,Wicket-Keeper Batsman,Top Order,Right Hand,N/A,N/A,2 Crore,CSK,Capped Wicket-Keepers,WK1
+Arshdeep Singh,India,Capped,Bowler,N/A,Left Hand,Left Arm,Left Arm Fast Medium,2 Crore,PBKS,Capped Fast Bowlers,FA1
+Bhuvneshwar Kumar,India,Capped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast Medium,2 Crore,RCB,Capped Fast Bowlers,FA1
+Jofra Archer,England,Capped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast,2 Crore,RR,Capped Fast Bowlers,FA1
+Josh Hazlewood,Australia,Capped,Bowler,N/A,Left Hand,Right Arm,Right Arm Fast Medium,2 Crore,RCB,Capped Fast Bowlers,FA1
+Kagiso Rabada,South Africa,Capped,Bowler,N/A,Left Hand,Right Arm,Right Arm Fast,2 Crore,GT,Capped Fast Bowlers,FA1
+Mayank Yadav,India,Capped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast,2 Crore,LSG,Capped Fast Bowlers,FA1
+Mohammed Siraj,India,Capped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast,2 Crore,GT,Capped Fast Bowlers,FA1
+Prasidh Krishna,India,Capped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast Medium,2 Crore,GT,Capped Fast Bowlers,FA1
+Akeal Hosein,West Indies,Capped,Bowler,N/A,Left Hand,Left Arm,Left Arm Slow Orthodox,2 Crore,CSK,Capped Spinners,SP1
+Kuldeep Yadav,India,Capped,Bowler,N/A,Left Hand,Left Arm,Left Arm Unorthodox,2 Crore,DC,Capped Spinners,SP1
+Mujeeb Ur Rahman,Afghanistan,Capped,Bowler,N/A,Right Hand,Right Arm,Right Arm Off Spin,2 Crore,KKR,Capped Spinners,SP1
+Noor Ahmad,Afghanistan,Capped,Bowler,N/A,Right Hand,Left Arm,Left Arm Unorthodox,2 Crore,CSK,Capped Spinners,SP1
+Ravi Bishnoi,India,Capped,Bowler,N/A,Right Hand,Right Arm,Right Arm Leg Spin,2 Crore,RR,Capped Spinners,SP1
+Varun Chakaravarthy,India,Capped,Bowler,N/A,Right Hand,Right Arm,Right Arm Leg Spin,2 Crore,KKR,Capped Spinners,SP1
+Yuzvendra Chahal,India,Capped,Bowler,N/A,Right Hand,Right Arm,Right Arm Leg Spin,2 Crore,PBKS,Capped Spinners,SP1
+Abdul Samad,India,Uncapped,Batsman,Middle Order,Right Hand,N/A,N/A,30 Lakhs,LSG,Uncapped Batters,UBA1
+Akshat Raghuwanshi,India,Uncapped,Batsman,Middle Order,Right Hand,N/A,N/A,30 Lakhs,LSG,Uncapped Batters,UBA1
+Angkrish Raghuvanshi,India,Uncapped,Batsman,Top Order,Right Hand,N/A,N/A,30 Lakhs,KKR,Uncapped Batters,UBA1
+Ashutosh Sharma,India,Uncapped,Batsman,Middle Order,Right Hand,N/A,N/A,30 Lakhs,DC,Uncapped Batters,UBA1
+Priyansh Arya,India,Uncapped,Batsman,Top Order,Left Hand,N/A,N/A,30 Lakhs,PBKS,Uncapped Batters,UBA1
+Sameer Rizvi,India,Uncapped,Batsman,Middle Order,Right Hand,N/A,N/A,30 Lakhs,DC,Uncapped Batters,UBA1
+Shashank Singh,India,Uncapped,Batsman,Middle Order,Right Hand,N/A,N/A,50 Lakhs,PBKS,Uncapped Batters,UBA1
+Shubham Dubey,India,Uncapped,Batsman,Middle Order,Left Hand,N/A,N/A,30 Lakhs,RR,Uncapped Batters,UBA1
+Anukul Roy,India,Uncapped,All-Rounder,Lower Order,Left Hand,Left Arm,Left Arm Slow Orthodox,30 Lakhs,KKR,Uncapped All-Rounders,UAL1
+Arshad Khan,India,Uncapped,All-Rounder,Lower Order,Left Hand,Left Arm,Left Arm Fast Medium,30 Lakhs,GT,Uncapped All-Rounders,UAL1
+Arshin Kulkarni,India,Uncapped,All-Rounder,Top Order,Right Hand,Right Arm,Right Arm Fast Medium,30 Lakhs,LSG,Uncapped All-Rounders,UAL1
+Ayush Badoni,India,Uncapped,All-Rounder,Middle Order,Right Hand,Right Arm,Right Arm Off Spin,50 Lakhs,LSG,Uncapped All-Rounders,UAL1
+Harpreet Brar,India,Uncapped,All-Rounder,Lower Order,Left Hand,Left Arm,Left Arm Slow Orthodox,30 Lakhs,PBKS,Uncapped All-Rounders,UAL1
+Madhav Tiwari,India,Uncapped,All-Rounder,Lower Order,Right Hand,Right Arm,Right Arm Fast Medium,30 Lakhs,DC,Uncapped All-Rounders,UAL1
+Rahul Tewatia,India,Uncapped,All-Rounder,Middle Order,Left Hand,Right Arm,Right Arm Leg Spin,50 Lakhs,GT,Uncapped All-Rounders,UAL1
+Vipraj Nigam,India,Uncapped,All-Rounder,Lower Order,Right Hand,Right Arm,Right Arm Leg Spin,30 Lakhs,DC,Uncapped All-Rounders,UAL1
+Anuj Rawat,India,Uncapped,Wicket-Keeper Batsman,Middle Order,Left Hand,N/A,N/A,30 Lakhs,GT,Uncapped Wicket-Keepers,UWK1
+Kartik Sharma,India,Uncapped,Wicket-Keeper Batsman,Middle Order,Right Hand,N/A,N/A,30 Lakhs,CSK,Uncapped Wicket-Keepers,UWK1
+Kumar Kushagra,India,Uncapped,Wicket-Keeper Batsman,Middle Order,Right Hand,N/A,N/A,30 Lakhs,GT,Uncapped Wicket-Keepers,UWK1
+Mukul Choudhary,India,Uncapped,Wicket-Keeper Batsman,Middle Order,Right Hand,N/A,N/A,30 Lakhs,LSG,Uncapped Wicket-Keepers,UWK1
+Prabhsimran Singh,India,Uncapped,Wicket-Keeper Batsman,Top Order,Right Hand,N/A,N/A,50 Lakhs,PBKS,Uncapped Wicket-Keepers,UWK1
+Salil Arora,India,Uncapped,Wicket-Keeper Batsman,Middle Order,Right Hand,N/A,N/A,30 Lakhs,SRH,Uncapped Wicket-Keepers,UWK1
+Urvil Patel,India,Uncapped,Wicket-Keeper Batsman,Top Order,Right Hand,N/A,N/A,30 Lakhs,CSK,Uncapped Wicket-Keepers,UWK1
+Vishnu Vinod,India,Uncapped,Wicket-Keeper Batsman,Middle Order,Right Hand,N/A,N/A,30 Lakhs,PBKS,Uncapped Wicket-Keepers,UWK1
+Abhinandan Singh,India,Uncapped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast Medium,30 Lakhs,RCB,Uncapped Fast Bowlers,UFA1
+Gurjapneet Singh,India,Uncapped,Bowler,N/A,Right Hand,Left Arm,Left Arm Fast Medium,30 Lakhs,CSK,Uncapped Fast Bowlers,UFA1
+Mohsin Khan,India,Uncapped,Bowler,N/A,Left Hand,Left Arm,Left Arm Fast Medium,50 Lakhs,LSG,Uncapped Fast Bowlers,UFA1
+Rasikh Dar,India,Uncapped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast Medium,30 Lakhs,RCB,Uncapped Fast Bowlers,UFA1
+Sushant Mishra,India,Uncapped,Bowler,N/A,Left Hand,Left Arm,Left Arm Fast Medium,30 Lakhs,RR,Uncapped Fast Bowlers,UFA1
+Vaibhav Arora,India,Uncapped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast Medium,30 Lakhs,KKR,Uncapped Fast Bowlers,UFA1
+Vijaykumar Vyshak,India,Uncapped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast Medium,30 Lakhs,PBKS,Uncapped Fast Bowlers,UFA1
+Yash Dayal,India,Uncapped,Bowler,N/A,Right Hand,Left Arm,Left Arm Fast Medium,50 Lakhs,RCB,Uncapped Fast Bowlers,UFA1
+Digvesh Singh Rathi,India,Uncapped,Bowler,N/A,Right Hand,Right Arm,Right Arm Leg Spin,30 Lakhs,LSG,Uncapped Spinners,USP1
+Kanishk Chouhan,India,Uncapped,Bowler,N/A,Right Hand,Right Arm,Right Arm Off Spin,30 Lakhs,RCB,Uncapped Spinners,USP1
+Krains Fuletra,India,Uncapped,Bowler,N/A,Right Hand,Left Arm,Left Arm Unorthodox,30 Lakhs,SRH,Uncapped Spinners,USP1
+Manimaran Siddharth,India,Uncapped,Bowler,N/A,Right Hand,Left Arm,Left Arm Slow Orthodox,30 Lakhs,LSG,Uncapped Spinners,USP1
+Prashant Solanki,India,Uncapped,Bowler,N/A,Right Hand,Right Arm,Right Arm Leg Spin,30 Lakhs,KKR,Uncapped Spinners,USP1
+Raghu Sharma,India,Uncapped,Bowler,N/A,Right Hand,Right Arm,Right Arm Leg Spin,50 Lakhs,MI,Uncapped Spinners,USP1
+Suyash Sharma,India,Uncapped,Bowler,N/A,Right Hand,Right Arm,Right Arm Leg Spin,30 Lakhs,RCB,Uncapped Spinners,USP1
+Zeeshan Ansari,India,Uncapped,Bowler,N/A,Right Hand,Right Arm,Right Arm Leg Spin,30 Lakhs,SRH,Uncapped Spinners,USP1
+Aiden Markram,South Africa,Capped,Batsman,Top Order,Right Hand,N/A,N/A,2 Crore,LSG,Capped Batters,BA2
+Ajinkya Rahane,India,Capped,Batsman,Top Order,Right Hand,N/A,N/A,1.5 Crore,KKR,Capped Batters,BA2
+Bevon Jacobs,New Zealand,Capped,Batsman,Middle Order,Right Hand,N/A,N/A,2 Crore,MI,Capped Batters,BA2
+Daryl Mitchell,New Zealand,Capped,Batsman,Middle Order,Right Hand,N/A,N/A,2 Crore,CSK,Capped Batters,BA2
+David Miller,South Africa,Capped,Batsman,Middle Order,Left Hand,N/A,N/A,2 Crore,DC,Capped Batters,BA2
+Devdutt Padikkal,India,Capped,Batsman,Top Order,Left Hand,N/A,N/A,2 Crore,RCB,Capped Batters,BA2
+Devon Conway,New Zealand,Capped,Batsman,Top Order,Left Hand,N/A,N/A,2 Crore,CSK,Capped Batters,BA2
+Jake Fraser-McGurk,Australia,Capped,Batsman,Top Order,Right Hand,N/A,N/A,2 Crore,DC,Capped Batters,BA2
+Tim David,Australia,Capped,Batsman,Middle Order,Right Hand,N/A,N/A,2 Crore,RCB,Capped Batters,BA2
+Jason Holder,West Indies,Capped,All-Rounder,Lower Order,Right Hand,Right Arm,Right Arm Medium Fast,2 Crore,GT,Capped All-Rounders,AL2
+Krunal Pandya,India,Capped,All-Rounder,Middle Order,Left Hand,Left Arm,Left Arm Slow Orthodox,2 Crore,RCB,Capped All-Rounders,AL2
+Liam Livingstone,England,Capped,All-Rounder,Middle Order,Right Hand,Right Arm,Right Arm Leg Spin,2 Crore,SRH,Capped All-Rounders,AL2
+Mitch Marsh,Australia,Capped,All-Rounder,Top Order,Right Hand,Right Arm,Right Arm Medium Fast,2 Crore,LSG,Capped All-Rounders,AL2
+Nitish Kumar Reddy,India,Capped,All-Rounder,Middle Order,Right Hand,Right Arm,Right Arm Medium Fast,2 Crore,SRH,Capped All-Rounders,AL2
+Ramandeep Singh,India,Capped,All-Rounder,Lower Order,Right Hand,Right Arm,Right Arm Medium Fast,2 Crore,KKR,Capped All-Rounders,AL2
+Venkatesh Iyer,India,Capped,All-Rounder,Top Order,Left Hand,Right Arm,Right Arm Medium Fast,2 Crore,RCB,Capped All-Rounders,AL2
+Will Jacks,England,Capped,All-Rounder,Top Order,Right Hand,Right Arm,Right Arm Off Spin,2 Crore,MI,Capped All-Rounders,AL2
+Finn Allen,New Zealand,Capped,Wicket-Keeper Batsman,Top Order,Right Hand,N/A,N/A,2 Crore,KKR,Capped Wicket-Keepers,WK2
+Jitesh Sharma,India,Capped,Wicket-Keeper Batsman,Middle Order,Right Hand,N/A,N/A,1 Crore,RCB,Capped Wicket-Keepers,WK2
+Lhuan-dré Pretorius,South Africa,Capped,Wicket-Keeper Batsman,Top Order,Left Hand,N/A,N/A,2 Crore,RR,Capped Wicket-Keepers,WK2
+Quinton de Kock,South Africa,Capped,Wicket-Keeper Batsman,Top Order,Left Hand,N/A,N/A,1 Crore,MI,Capped Wicket-Keepers,WK2
+Shai Hope,West Indies,Capped,Wicket-Keeper Batsman,Middle Order,Right Hand,N/A,N/A,2 Crore,DC,Capped Wicket-Keepers,WK2
+Tim Seifert,New Zealand,Capped,Wicket-Keeper Batsman,Top Order,Right Hand,N/A,N/A,1.5 Crore,KKR,Capped Wicket-Keepers,WK2
+Tom Banton,England,Capped,Wicket-Keeper Batsman,Top Order,Right Hand,N/A,N/A,2 Crore,GT,Capped Wicket-Keepers,WK2
+Harshal Patel,India,Capped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast Medium,2 Crore,SRH,Capped Fast Bowlers,FA2
+Harshit Rana,India,Capped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast,2 Crore,KKR,Capped Fast Bowlers,FA2
+Jacob Duffy,New Zealand,Capped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast Medium,2 Crore,RCB,Capped Fast Bowlers,FA2
+Khaleel Ahmed,India,Capped,Bowler,N/A,Right Hand,Left Arm,Left Arm Fast Medium,2 Crore,CSK,Capped Fast Bowlers,FA2
+Matt Henry,New Zealand,Capped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast Medium,2 Crore,CSK,Capped Fast Bowlers,FA2
+Mitchell Starc,Australia,Capped,Bowler,N/A,Left Hand,Left Arm,Left Arm Fast,2 Crore,DC,Capped Fast Bowlers,FA2
+Mohammad Shami,India,Capped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast Medium,2 Crore,LSG,Capped Fast Bowlers,FA2
+Mukesh Kumar,India,Capped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast Medium,2 Crore,DC,Capped Fast Bowlers,FA2
+Sandeep Sharma,India,Capped,Bowler,N/A,Right Hand,Right Arm,Right Arm Medium Fast,2 Crore,RR,Capped Fast Bowlers,FA2
+Thangarasu Natarajan,India,Capped,Bowler,N/A,Left Hand,Left Arm,Left Arm Medium Fast,2 Crore,DC,Capped Fast Bowlers,FA2
+Allah Mohammad Ghazanfar,Afghanistan,Capped,Bowler,N/A,Right Hand,Right Arm,Right Arm Off Spin,1.5 Crore,MI,Capped Spinners,SP2
+Arab Gul,Afghanistan,Capped,Bowler,N/A,Right Hand,Right Arm,Right Arm Leg Spin,75 Lakhs,N/A,Capped Spinners,SP2
+Maheesh Theekshana,Sri Lanka,Capped,Bowler,N/A,Right Hand,Right Arm,Right Arm Off Spin,1 Crore,RR,Capped Spinners,SP2
+Manav Suthar,India,Capped,Bowler,N/A,Left Hand,Left Arm,Left Arm Slow Orthodox,30 Lakhs,GT,Capped Spinners,SP2
+Rahul Chahar,India,Capped,Bowler,N/A,Right Hand,Right Arm,Right Arm Leg Spin,1 Crore,CSK,Capped Spinners,SP2
+Sai Kishore,India,Capped,Bowler,N/A,Left Hand,Left Arm,Left Arm Slow Orthodox,75 Lakhs,GT,Capped Spinners,SP2
+Aman Rao,India,Uncapped,Batsman,Middle Order,Right Hand,N/A,N/A,30 Lakhs,RR,Uncapped Batters,UBA2
+Aniket Verma,India,Uncapped,Batsman,Middle Order,Right Hand,N/A,N/A,30 Lakhs,SRH,Uncapped Batters,UBA2
+Ayush Mhatre,India,Uncapped,Batsman,Top Order,Right Hand,N/A,N/A,30 Lakhs,CSK,Uncapped Batters,UBA2
+Harnoor Singh,India,Uncapped,Batsman,Top Order,Left Hand,N/A,N/A,30 Lakhs,PBKS,Uncapped Batters,UBA2
+Mahipal Lomror,India,Uncapped,Batsman,Middle Order,Left Hand,N/A,N/A,40 Lakhs,MI,Uncapped Batters,UBA2
+Nitish Rana,India,Uncapped,Batsman,Top Order,Left Hand,N/A,N/A,50 Lakhs,DC,Uncapped Batters,UBA2
+Ravichandran Smaran,India,Uncapped,Batsman,Middle Order,Left Hand,N/A,N/A,30 Lakhs,SRH,Uncapped Batters,UBA2
+Sarthak Ranjan,India,Uncapped,Batsman,Top Order,Right Hand,N/A,N/A,30 Lakhs,KKR,Uncapped Batters,UBA2
+Krish Bhagat,India,Uncapped,All-Rounder,Lower Order,Right Hand,Right Arm,Right Arm Fast Medium,30 Lakhs,MI,Uncapped All-Rounders,UAL2
+Manvanth Kumar,India,Uncapped,All-Rounder,Lower Order,Left Hand,Right Arm,Right Arm Medium Fast,30 Lakhs,DC,Uncapped All-Rounders,UAL2
+Musheer Khan,India,Uncapped,All-Rounder,Top Order,Right Hand,Left Arm,Left Arm Slow Orthodox,30 Lakhs,PBKS,Uncapped All-Rounders,UAL2
+Nehal Wadhera,India,Uncapped,All-Rounder,Middle Order,Left Hand,Right Arm,Right Arm Leg Spin,30 Lakhs,PBKS,Uncapped All-Rounders,UAL2
+Nishant Sindhu,India,Uncapped,All-Rounder,Middle Order,Left Hand,Left Arm,Left Arm Slow Orthodox,30 Lakhs,GT,Uncapped All-Rounders,UAL2
+Prashant Veer,India,Uncapped,All-Rounder,Lower Order,Left Hand,Left Arm,Left Arm Slow Orthodox,30 Lakhs,CSK,Uncapped All-Rounders,UAL2
+Raj Bawa,India,Uncapped,All-Rounder,Middle Order,Left Hand,Right Arm,Right Arm Medium Fast,30 Lakhs,MI,Uncapped All-Rounders,UAL2
+Ramakrishna Ghosh,India,Uncapped,All-Rounder,Lower Order,Right Hand,Right Arm,Right Arm Medium,30 Lakhs,CSK,Uncapped All-Rounders,UAL2
+Abishek Porel,India,Uncapped,Wicket-Keeper Batsman,Top Order,Left Hand,N/A,N/A,40 Lakhs,DC,Uncapped Wicket-Keepers,UWK2
+Aryan Juyal,India,Uncapped,Wicket-Keeper Batsman,Top Order,Right Hand,N/A,N/A,30 Lakhs,MI,Uncapped Wicket-Keepers,UWK2
+Harvik Desai,India,Uncapped,Wicket-Keeper Batsman,Top Order,Right Hand,N/A,N/A,30 Lakhs,MI,Uncapped Wicket-Keepers,UWK2
+Kunal Singh Rathore,India,Uncapped,Wicket-Keeper Batsman,Top Order,Left Hand,N/A,N/A,30 Lakhs,RR,Uncapped Wicket-Keepers,UWK2
+Mohammed Azharuddeen,India,Uncapped,Wicket-Keeper Batsman,Top Order,Right Hand,N/A,N/A,30 Lakhs,RCB,Uncapped Wicket-Keepers,UWK2
+Ravi Singh,India,Uncapped,Wicket-Keeper Batsman,Middle Order,Left Hand,N/A,N/A,30 Lakhs,RR,Uncapped Wicket-Keepers,UWK2
+Robin Minz,India,Uncapped,Wicket-Keeper Batsman,Middle Order,Left Hand,N/A,N/A,30 Lakhs,MI,Uncapped Wicket-Keepers,UWK2
+Tejasvi Dahiya,India,Uncapped,Wicket-Keeper Batsman,Middle Order,Right Hand,N/A,N/A,30 Lakhs,KKR,Uncapped Wicket-Keepers,UWK2
+Akash Singh,India,Uncapped,Bowler,N/A,Right Hand,Left Arm,Left Arm Fast Medium,30 Lakhs,LSG,Uncapped Fast Bowlers,UFA2
+Arjun Tendulkar,India,Uncapped,Bowler,N/A,Left Hand,Left Arm,Left Arm Medium Fast,30 Lakhs,LSG,Uncapped Fast Bowlers,UFA2
+Ashwani Kumar,India,Uncapped,Bowler,N/A,Left Hand,Left Arm,Left Arm Fast Medium,30 Lakhs,MI,Uncapped Fast Bowlers,UFA2
+Brijesh Sharma,India,Uncapped,Bowler,N/A,Right Hand,Right Arm,Right Arm Medium,30 Lakhs,RR,Uncapped Fast Bowlers,UFA2
+Kartik Tyagi,India,Uncapped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast,30 Lakhs,KKR,Uncapped Fast Bowlers,UFA2
+Mukesh Choudhary,India,Uncapped,Bowler,N/A,Left Hand,Left Arm,Left Arm Fast Medium,30 Lakhs,CSK,Uncapped Fast Bowlers,UFA2
+Praful Hinge,India,Uncapped,Bowler,N/A,Right Hand,Right Arm,Right Arm Medium,30 Lakhs,SRH,Uncapped Fast Bowlers,UFA2
+Sakib Hussain,India,Uncapped,Bowler,N/A,Right Hand,Right Arm,Right Arm Medium,30 Lakhs,SRH,Uncapped Fast Bowlers,UFA2
+Kumar Kartikeya,India,Uncapped,Bowler,N/A,Right Hand,Left Arm,Left Arm Slow Orthodox,30 Lakhs,RR,Uncapped Spinners,USP2
+Mayank Markande,India,Uncapped,Bowler,N/A,Right Hand,Right Arm,Right Arm Leg Spin,30 Lakhs,MI,Uncapped Spinners,USP2
+Satvik Deswal,India,Uncapped,Bowler,N/A,Right Hand,Left Arm,Left Arm Unorthodox,30 Lakhs,RCB,Uncapped Spinners,USP2
+Shivang Kumar,India,Uncapped,Bowler,N/A,Right Hand,Left Arm,Left Arm Unorthodox,30 Lakhs,SRH,Uncapped Spinners,USP2
+Shreyas Gopal,India,Uncapped,Bowler,N/A,Right Hand,Right Arm,Right Arm Leg Spin,30 Lakhs,CSK,Uncapped Spinners,USP2
+Tripurana Vijay,India,Uncapped,Bowler,N/A,Right Hand,Right Arm,Right Arm Off Spin,30 Lakhs,DC,Uncapped Spinners,USP2
+Vicky Ostwal,India,Uncapped,Bowler,N/A,Right Hand,Left Arm,Left Arm Slow Orthodox,30 Lakhs,RCB,Uncapped Spinners,USP2
+Yash Punja,India,Uncapped,Bowler,N/A,Right Hand,Right Arm,Right Arm Leg Spin,30 Lakhs,RR,Uncapped Spinners,USP2
+Dewald Brevis,South Africa,Capped,Batsman,Middle Order,Right Hand,N/A,N/A,75 Lakhs,CSK,Capped Batters,BA3
+Manish Pandey,India,Capped,Batsman,Middle Order,Right Hand,N/A,N/A,75 Lakhs,KKR,Capped Batters,BA3
+Prithvi Shaw,India,Capped,Batsman,Top Order,Right Hand,N/A,N/A,75 Lakhs,DC,Capped Batters,BA3
+Rovman Powell,West Indies,Capped,Batsman,Middle Order,Right Hand,N/A,N/A,1.5 Crore,KKR,Capped Batters,BA3
+Sarfaraz Khan,India,Capped,Batsman,Middle Order,Right Hand,N/A,N/A,75 Lakhs,CSK,Capped Batters,BA3
+Sherfane Rutherford,West Indies,Capped,Batsman,Middle Order,Left Hand,N/A,N/A,1.5 Crore,MI,Capped Batters,BA3
+Shimron Hetmyer,West Indies,Capped,Batsman,Middle Order,Left Hand,N/A,N/A,2 Crore,RR,Capped Batters,BA3
+Ben Stokes,England,Capped,All-Rounder,Middle Order,Left Hand,Right Arm,Right Arm Medium Fast,2 Crore,CSK,Capped All-Rounders,AL3
+Cooper Connolly,Australia,Capped,All-Rounder,Middle Order,Left Hand,Left Arm,Left Arm Slow Orthodox,2 Crore,PBKS,Capped All-Rounders,AL3
+Glenn Phillips,New Zealand,Capped,All-Rounder,Middle Order,Right Hand,Right Arm,Right Arm Off Spin,2 Crore,GT,Capped All-Rounders,AL3
+Mitch Santner,New Zealand,Capped,All-Rounder,Lower Order,Left Hand,Left Arm,Left Arm Slow Orthodox,2 Crore,MI,Capped All-Rounders,AL3
+Rachin Ravindra,New Zealand,Capped,All-Rounder,Top Order,Left Hand,Left Arm,Left Arm Slow Orthodox,2 Crore,KKR,Capped All-Rounders,AL3
+Sam Curran,England,Capped,All-Rounder,Middle Order,Left Hand,Left Arm,Left Arm Medium Fast,2 Crore,RR,Capped All-Rounders,AL3
+Shardul Thakur,India,Capped,All-Rounder,Lower Order,Right Hand,Right Arm,Right Arm Fast Medium,2 Crore,MI,Capped All-Rounders,AL3
+Washington Sundar,India,Capped,All-Rounder,Middle Order,Left Hand,Right Arm,Right Arm Off Spin,2 Crore,GT,Capped All-Rounders,AL3
+Connor Esterhuizen,South Africa,Capped,Wicket-Keeper Batsman,Top Order,Right Hand,N/A,N/A,75 Lakhs,GT,Capped Wicket-Keepers,WK3
+Donovan Ferreira,South Africa,Capped,Wicket-Keeper Batsman,Middle Order,Right Hand,N/A,N/A,75 Lakhs,RR,Capped Wicket-Keepers,WK3
+Jordan Cox,England,Capped,Wicket-Keeper Batsman,Middle Order,Right Hand,N/A,N/A,75 Lakhs,RCB,Capped Wicket-Keepers,WK3
+Kusal Mendis,Sri Lanka,Capped,Wicket-Keeper Batsman,Top Order,Right Hand,N/A,N/A,1 Crore,GT,Capped Wicket-Keepers,WK3
+Rahul Tripathi,India,Capped,Wicket-Keeper Batsman,Top Order,Right Hand,N/A,N/A,75 Lakhs,KKR,Capped Wicket-Keepers,WK3
+Ryan Rickelton,South Africa,Capped,Wicket-Keeper Batsman,Top Order,Left Hand,N/A,N/A,1 Crore,MI,Capped Wicket-Keepers,WK3
+Anrich Nortje,South Africa,Capped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast,2 Crore,LSG,Capped Fast Bowlers,FA3
+Avesh Khan,India,Capped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast,2 Crore,LSG,Capped Fast Bowlers,FA3
+Deepak Chahar,India,Capped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast,2 Crore,MI,Capped Fast Bowlers,FA3
+Kyle Jamieson,New Zealand,Capped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast Medium,2 Crore,DC,Capped Fast Bowlers,FA3
+Lungi Ngidi,South Africa,Capped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast Medium,2 Crore,DC,Capped Fast Bowlers,FA3
+Mahli Beardman,Australia,Capped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast,2 Crore,N/A,Capped Fast Bowlers,FA3
+Matheesha Pathirana,Sri Lanka,Capped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast,2 Crore,KKR,Capped Fast Bowlers,FA3
+Trent Boult,New Zealand,Capped,Bowler,N/A,Right Hand,Left Arm,Left Arm Fast,2 Crore,MI,Capped Fast Bowlers,FA3
+Abhinav Manohar,India,Uncapped,Batsman,Middle Order,Right Hand,N/A,N/A,30 Lakhs,SRH,Uncapped Batters,UBA3
+Ashwin Hebbar,India,Uncapped,Batsman,Top Order,Right Hand,N/A,N/A,30 Lakhs,DC,Uncapped Batters,UBA3
+Atharva Taide,India,Uncapped,Batsman,Top Order,Left Hand,N/A,N/A,30 Lakhs,SRH,Uncapped Batters,UBA3
+Himmat Singh,India,Uncapped,Batsman,Middle Order,Right Hand,N/A,N/A,30 Lakhs,LSG,Uncapped Batters,UBA3
+Sahil Parakh,India,Uncapped,Batsman,Top Order,Left Hand,N/A,N/A,30 Lakhs,DC,Uncapped Batters,UBA3
+Shahrukh Khan,India,Uncapped,Batsman,Middle Order,Right Hand,N/A,N/A,30 Lakhs,GT,Uncapped Batters,UBA3
+Vihaan Malhotra,India,Uncapped,Batsman,Middle Order,Left Hand,N/A,N/A,30 Lakhs,RCB,Uncapped Batters,UBA3
+Yash Dhull,India,Uncapped,Batsman,Top Order,Right Hand,N/A,N/A,30 Lakhs,DC,Uncapped Batters,UBA3
+Aman Khan,India,Uncapped,All-Rounder,Middle Order,Right Hand,Right Arm,Right Arm Medium Fast,30 Lakhs,CSK,Uncapped All-Rounders,UAL3
+Atharva Ankolekar,India,Uncapped,All-Rounder,Lower Order,Left Hand,Left Arm,Left Arm Slow Orthodox,30 Lakhs,MI,Uncapped All-Rounders,UAL3
+Daksh Kamra,India,Uncapped,All-Rounder,Lower Order,Right Hand,Right Arm,Right Arm Leg Spin,30 Lakhs,KKR,Uncapped All-Rounders,UAL3
+Emanjot Singh Chahal,India,Uncapped,All-Rounder,Lower Order,Right Hand,Left Arm,Left Arm Slow Orthodox,30 Lakhs,RR,Uncapped All-Rounders,UAL3
+Mangesh Yadav,India,Uncapped,All-Rounder,Lower Order,Left Hand,Left Arm,Left Arm Fast,30 Lakhs,RCB,Uncapped All-Rounders,UAL3
+Sanvir Singh,India,Uncapped,All-Rounder,Middle Order,Right Hand,Right Arm,Right Arm Fast,30 Lakhs,SRH,Uncapped All-Rounders,UAL3
+Swapnil Singh,India,Uncapped,All-Rounder,Lower Order,Right Hand,Left Arm,Left Arm Slow Orthodox,30 Lakhs,RCB,Uncapped All-Rounders,UAL3
+Yudhvir Singh,India,Uncapped,All-Rounder,Lower Order,Right Hand,Right Arm,Right Arm Fast,30 Lakhs,RR,Uncapped All-Rounders,UAL3
+Andries Gous,USA,Uncapped,Wicket-Keeper Batsman,Top Order,Right Hand,N/A,N/A,50 Lakhs,N/A,Uncapped Wicket-Keepers,UWK3
+Bipin Saurabh,India,Uncapped,Wicket-Keeper Batsman,Middle Order,Right Hand,N/A,N/A,30 Lakhs,N/A,Uncapped Wicket-Keepers,UWK3
+Harvansh Pangalia,India,Uncapped,Wicket-Keeper Batsman,Middle Order,Left Hand,N/A,N/A,30 Lakhs,N/A,Uncapped Wicket-Keepers,UWK3
+Kunal Chandela,India,Uncapped,Wicket-Keeper Batsman,Top Order,Right Hand,N/A,N/A,30 Lakhs,N/A,Uncapped Wicket-Keepers,UWK3
+Ruchit Ahir,India,Uncapped,Wicket-Keeper Batsman,Middle Order,Right Hand,N/A,N/A,30 Lakhs,MI,Uncapped Wicket-Keepers,UWK3
+SDNV Prasad,India,Uncapped,Wicket-Keeper Batsman,Middle Order,Left Hand,N/A,N/A,30 Lakhs,N/A,Uncapped Wicket-Keepers,UWK3
+Siddharth Joon,India,Uncapped,Wicket-Keeper Batsman,Middle Order,Left Hand,N/A,N/A,30 Lakhs,N/A,Uncapped Wicket-Keepers,UWK3
+Yash Dalal,India,Uncapped,Wicket-Keeper Batsman,Top Order,Right Hand,N/A,N/A,30 Lakhs,N/A,Uncapped Wicket-Keepers,UWK3
+Chetan Sakariya,India,Uncapped,Bowler,N/A,Left Hand,Left Arm,Left Arm Medium Fast,30 Lakhs,KKR,Uncapped Fast Bowlers,UFA3
+Ishant Sharma,India,Uncapped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast,50 Lakhs,GT,Uncapped Fast Bowlers,UFA3
+KM Asif,India,Uncapped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast Medium,30 Lakhs,RR,Uncapped Fast Bowlers,UFA3
+Naman Tiwari,India,Uncapped,Bowler,N/A,Left Hand,Left Arm,Left Arm Fast,30 Lakhs,LSG,Uncapped Fast Bowlers,UFA3
+Onkar Tarmale,India,Uncapped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast,30 Lakhs,SRH,Uncapped Fast Bowlers,UFA3
+Satyanarayana Raju,India,Uncapped,Bowler,N/A,Right Hand,Right Arm,Right Arm Medium Fast,30 Lakhs,MI,Uncapped Fast Bowlers,UFA3
+Saurabh Dubey,India,Uncapped,Bowler,N/A,Right Hand,Left Arm,Left Arm Medium Fast,30 Lakhs,KKR,Uncapped Fast Bowlers,UFA3
+Simarjeet Singh,India,Uncapped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast,30 Lakhs,SRH,Uncapped Fast Bowlers,UFA3
+Amit Kumar,India,Uncapped,Bowler,N/A,Right Hand,Right Arm,Right Arm Leg Spin,30 Lakhs,SRH,Uncapped Spinners,USP3
+Badal Rawat,India,Uncapped,Bowler,N/A,Right Hand,Left Arm,Left Arm Unorthodox,30 Lakhs,N/A,Uncapped Spinners,USP3
+Bailapudi Yeswanth,India,Uncapped,Bowler,N/A,Right Hand,Right Arm,Right Arm Leg Spin,30 Lakhs,N/A,Uncapped Spinners,USP3
+Gurdeep Singh Sodhi,India,Uncapped,Bowler,N/A,Right Hand,Right Arm,Right Arm Leg Spin,30 Lakhs,N/A,Uncapped Spinners,USP3
+Jhathavedh Subramanyan,India,Uncapped,Bowler,N/A,Right Hand,Right Arm,Right Arm Leg Spin,30 Lakhs,SRH,Uncapped Spinners,USP3
+Mohit Rathee,India,Uncapped,Bowler,N/A,Right Hand,Right Arm,Right Arm Leg Spin,30 Lakhs,RCB,Uncapped Spinners,USP3
+Vignesh Puthur,India,Uncapped,Bowler,N/A,Right Hand,Left Arm,Left Arm Unorthodox,30 Lakhs,RR,Uncapped Spinners,USP3
+Vishal Nishad,India,Uncapped,Bowler,N/A,Right Hand,Right Arm,Right Arm Leg Spin,30 Lakhs,PBKS,Uncapped Spinners,USP3
+Karun Nair,India,Capped,Batsman,Top Order,Right Hand,N/A,N/A,75 Lakhs,DC,Capped Batters,BA4
+Pathum Nissanka,Sri Lanka,Capped,Batsman,Top Order,Right Hand,N/A,N/A,75 Lakhs,DC,Capped Batters,BA4
+Sineth Jayawardena,Sri Lanka,Capped,Batsman,Top Order,Left Hand,N/A,N/A,75 Lakhs,N/A,Capped Batters,BA4
+Vaibhav Sooryavanshi,India,Capped,Batsman,Top Order,Left Hand,N/A,N/A,30 Lakhs,RR,Capped Batters,BA4
+Azmatullah Omarzai,Afghanistan,Capped,All-Rounder,Middle Order,Right Hand,Right Arm,Right Arm Fast Medium,1.5 Crore,PBKS,Capped All-Rounders,AL4
+Dan Lawrence,England,Capped,All-Rounder,Middle Order,Right Hand,Right Arm,Right Arm Off Spin,2 Crore,N/A,Capped All-Rounders,AL4
+Jamie Overton,England,Capped,All-Rounder,Lower Order,Right Hand,Right Arm,Right Arm Fast Medium,1.5 Crore,CSK,Capped All-Rounders,AL4
+Michael Bracewell,New Zealand,Capped,All-Rounder,Middle Order,Left Hand,Right Arm,Right Arm Off Spin,2 Crore,RCB,Capped All-Rounders,AL4
+Romario Shepherd,West Indies,Capped,All-Rounder,Lower Order,Right Hand,Right Arm,Right Arm Fast Medium,1.5 Crore,RCB,Capped All-Rounders,AL4
+Tom Curran,England,Capped,All-Rounder,Lower Order,Right Hand,Right Arm,Right Arm Fast,2 Crore,RCB,Capped All-Rounders,AL4
+Wanindu Hasaranga,Sri Lanka,Capped,All-Rounder,Lower Order,Right Hand,Right Arm,Right Arm Leg Spin,2 Crore,LSG,Capped All-Rounders,AL4
+Wiaan Mulder,South Africa,Capped,All-Rounder,Middle Order,Right Hand,Right Arm,Right Arm Medium Fast,2 Crore,SRH,Capped All-Rounders,AL4
+Adam Milne,New Zealand,Capped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast,2 Crore,RR,Capped Fast Bowlers,FA4
+Fazalhaq Farooqi,Afghanistan,Capped,Bowler,N/A,Right Hand,Left Arm,Left Arm Fast Medium,2 Crore,RR,Capped Fast Bowlers,FA4
+Gerald Coetzee,South Africa,Capped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast,2 Crore,SRH,Capped Fast Bowlers,FA4
+Jayden Seales,West Indies,Capped,Bowler,N/A,Left Hand,Right Arm,Right Arm Fast Medium,1.5 Crore,N/A,Capped Fast Bowlers,FA4
+Riley Meredith,Australia,Capped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast,1.5 Crore,MI,Capped Fast Bowlers,FA4
+Sonny Baker,England,Capped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast,2 Crore,N/A,Capped Fast Bowlers,FA4
+Spencer Johnson,Australia,Capped,Bowler,N/A,Left Hand,Left Arm,Left Arm Fast,2 Crore,CSK,Capped Fast Bowlers,FA4
+Will O'Rourke,New Zealand,Capped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast,2 Crore,LSG,Capped Fast Bowlers,FA4
+Aarya Desai,India,Uncapped,Batsman,Top Order,Left Hand,N/A,N/A,30 Lakhs,KKR,Uncapped Batters,UBA4
+Ajay Mandal,India,Uncapped,Batsman,Lower Order,Left Hand,N/A,N/A,30 Lakhs,DC,Uncapped Batters,UBA4
+Anmolpreet Singh,India,Uncapped,Batsman,Top Order,Right Hand,N/A,N/A,30 Lakhs,SRH,Uncapped Batters,UBA4
+Danish Malewar,India,Uncapped,Batsman,Top Order,Right Hand,N/A,N/A,30 Lakhs,MI,Uncapped Batters,UBA4
+Manan Vohra,India,Uncapped,Batsman,Top Order,Right Hand,N/A,N/A,30 Lakhs,LSG,Uncapped Batters,UBA4
+Paul Walter,England,Uncapped,Batsman,Middle Order,Left Hand,N/A,N/A,50 Lakhs,N/A,Uncapped Batters,UBA4
+Pukhraj Mann,India,Uncapped,Batsman,Middle Order,Left Hand,N/A,N/A,30 Lakhs,N/A,Uncapped Batters,UBA4
+Uday Saharan,India,Uncapped,Batsman,Top Order,Right Hand,N/A,N/A,30 Lakhs,N/A,Uncapped Batters,UBA4
+Amshi de Silva,USA,Uncapped,All-Rounder,Lower Order,Right Hand,Right Arm,Right Arm Fast,40 Lakhs,N/A,Uncapped All-Rounders,UAL4
+Hrithik Shokeen,India,Uncapped,All-Rounder,Lower Order,Right Hand,Right Arm,Right Arm Off Spin,30 Lakhs,MI,Uncapped All-Rounders,UAL4
+Jordan Thompson,England,Uncapped,All-Rounder,Lower Order,Left Hand,Right Arm,Right Arm Fast Medium,50 Lakhs,N/A,Uncapped All-Rounders,UAL4
+Khilan Patel,India,Uncapped,All-Rounder,Lower Order,Left Hand,Left Arm,Left Arm Slow Orthodox,30 Lakhs,N/A,Uncapped All-Rounders,UAL4
+Mayank Rawat,India,Uncapped,All-Rounder,Middle Order,Right Hand,Right Arm,Right Arm Off Spin,30 Lakhs,MI,Uncapped All-Rounders,UAL4
+Praveen Dubey,India,Uncapped,All-Rounder,Lower Order,Right Hand,Right Arm,Right Arm Leg Spin,30 Lakhs,PBKS,Uncapped All-Rounders,UAL4
+Tanush Kotian,India,Uncapped,All-Rounder,Lower Order,Right Hand,Right Arm,Right Arm Off Spin,30 Lakhs,RR,Uncapped All-Rounders,UAL4
+Yuvraj Chaudhary,India,Uncapped,All-Rounder,Middle Order,Left Hand,Left Arm,Left Arm Slow Orthodox,30 Lakhs,LSG,Uncapped All-Rounders,UAL4
+Abhishek Pathak,India,Uncapped,Wicket-Keeper Batsman,Top Order,Right Hand,N/A,N/A,30 Lakhs,N/A,Uncapped Wicket-Keepers,UWK4
+Aditya Raval,India,Uncapped,Wicket-Keeper Batsman,Middle Order,Right Hand,N/A,N/A,30 Lakhs,N/A,Uncapped Wicket-Keepers,UWK4
+Ashish Siwach,India,Uncapped,Wicket-Keeper Batsman,Middle Order,Right Hand,N/A,N/A,30 Lakhs,N/A,Uncapped Wicket-Keepers,UWK4
+Athish SR,India,Uncapped,Wicket-Keeper Batsman,Top Order,Left Hand,N/A,N/A,30 Lakhs,N/A,Uncapped Wicket-Keepers,UWK4
+Dinesh Bana,India,Uncapped,Wicket-Keeper Batsman,Middle Order,Right Hand,N/A,N/A,30 Lakhs,N/A,Uncapped Wicket-Keepers,UWK4
+Hardik Tamore,India,Uncapped,Wicket-Keeper Batsman,Top Order,Right Hand,N/A,N/A,30 Lakhs,N/A,Uncapped Wicket-Keepers,UWK4
+Rituraj Sharma,India,Uncapped,Wicket-Keeper Batsman,Middle Order,Left Hand,N/A,N/A,30 Lakhs,N/A,Uncapped Wicket-Keepers,UWK4
+Tushar Raheja,India,Uncapped,Wicket-Keeper Batsman,Top Order,Left Hand,N/A,N/A,30 Lakhs,N/A,Uncapped Wicket-Keepers,UWK4
+Abhilash Shetty,India,Uncapped,Bowler,N/A,Left Hand,Left Arm,Left Arm Fast,30 Lakhs,N/A,Uncapped Fast Bowlers,UFA4
+Divansh Rawat,India,Uncapped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast,50 Lakhs,N/A,Uncapped Fast Bowlers,UFA4
+Jakeem Pollard,West Indies,Uncapped,Bowler,N/A,Left Hand,Left Arm,Left Arm Fast,40 Lakhs,N/A,Uncapped Fast Bowlers,UFA4
+Kuldip Yadav,India,Uncapped,Bowler,N/A,Left Hand,Left Arm,Left Arm Medium Fast,30 Lakhs,CSK,Uncapped Fast Bowlers,UFA4
+Mohammed Izhar,India,Uncapped,Bowler,N/A,Right Hand,Left Arm,Left Arm Fast,30 Lakhs,N/A,Uncapped Fast Bowlers,UFA4
+Money Grewal,India,Uncapped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast,30 Lakhs,N/A,Uncapped Fast Bowlers,UFA4
+Pratyush Kumar,India,Uncapped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast,30 Lakhs,N/A,Uncapped Fast Bowlers,UFA4
+Vidwath Kaverappa,India,Uncapped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast Medium,30 Lakhs,PBKS,Uncapped Fast Bowlers,UFA4
+Aniket Rahal,India,Uncapped,Bowler,N/A,Right Hand,Left Arm,Left Arm Unorthodox,30 Lakhs,N/A,Uncapped Spinners,USP4
+Jassinder Singh,India,Uncapped,Bowler,N/A,Right Hand,Right Arm,Right Arm Off Spin,30 Lakhs,N/A,Uncapped Spinners,USP4
+Jikku Bright,India,Uncapped,Bowler,N/A,Right Hand,Right Arm,Right Arm Off Spin,30 Lakhs,N/A,Uncapped Spinners,USP4
+Karthik B Nair,India,Uncapped,Bowler,N/A,Right Hand,Right Arm,Right Arm Leg Spin,30 Lakhs,N/A,Uncapped Spinners,USP4
+Kartik Chadha,India,Uncapped,Bowler,N/A,Left Hand,Right Arm,Right Arm Leg Spin,30 Lakhs,N/A,Uncapped Spinners,USP4
+Rahul Bhutra,India,Uncapped,Bowler,N/A,Left Hand,Right Arm,Right Arm Leg Spin,30 Lakhs,N/A,Uncapped Spinners,USP4
+Rohan Bhutra,India,Uncapped,Bowler,N/A,Right Hand,Right Arm,Right Arm Leg Spin,30 Lakhs,N/A,Uncapped Spinners,USP4
+Shivam Shukla,India,Uncapped,Bowler,N/A,Right Hand,Right Arm,Right Arm Leg Spin,30 Lakhs,N/A,Uncapped Spinners,USP4
+Ben Dwarshuis,Australia,Capped,All-Rounder,Lower Order,Left Hand,Left Arm,Left Arm Fast Medium,1 Crore,PBKS,Capped All-Rounders,AL5
+Brydon Carse,England,Capped,All-Rounder,Lower Order,Right Hand,Right Arm,Right Arm Fast,1 Crore,SRH,Capped All-Rounders,AL5
+Daniel Sams,Australia,Capped,All-Rounder,Lower Order,Right Hand,Left Arm,Left Arm Fast,1.5 Crore,LSG,Capped All-Rounders,AL5
+David Wiese,South Africa,Capped,All-Rounder,Lower Order,Right Hand,Right Arm,Right Arm Medium Fast,1.5 Crore,KKR,Capped All-Rounders,AL5
+Keemo Paul,West Indies,Capped,All-Rounder,Lower Order,Right Hand,Right Arm,Right Arm Fast Medium,1.5 Crore,DC,Capped All-Rounders,AL5
+Matthew Forde,West Indies,Capped,All-Rounder,Lower Order,Right Hand,Right Arm,Right Arm Fast,1.25 Crore,N/A,Capped All-Rounders,AL5
+Shahbaz Ahmed,India,Capped,All-Rounder,Middle Order,Left Hand,Left Arm,Left Arm Slow Orthodox,1 Crore,LSG,Capped All-Rounders,AL5
+Akash Deep,India,Capped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast,1 Crore,KKR,Capped Fast Bowlers,FA5
+Billy Stanlake,Australia,Capped,Bowler,N/A,Left Hand,Right Arm,Right Arm Fast,1.25 Crore,SRH,Capped Fast Bowlers,FA5
+Jaydev Unadkat,India,Capped,Bowler,N/A,Right Hand,Left Arm,Left Arm Fast Medium,1 Crore,SRH,Capped Fast Bowlers,FA5
+Nandre Burger,South Africa,Capped,Bowler,N/A,Left Hand,Left Arm,Left Arm Fast Medium,1.25 Crore,RR,Capped Fast Bowlers,FA5
+Nathan Ellis,Australia,Capped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast Medium,1.25 Crore,CSK,Capped Fast Bowlers,FA5
+Ottneil Baartman,South Africa,Capped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast Medium,1 Crore,N/A,Capped Fast Bowlers,FA5
+Richard Gleeson,England,Capped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast,1.5 Crore,RCB,Capped Fast Bowlers,FA5
+Tushar Deshpande,India,Capped,Bowler,N/A,Left Hand,Right Arm,Right Arm Fast,1 Crore,RR,Capped Fast Bowlers,FA5
+Aaryavir Sehwag,India,Uncapped,Batsman,Top Order,Right Hand,N/A,N/A,30 Lakhs,N/A,Uncapped Batters,UBA5
+Aman Mokhade,India,Uncapped,Batsman,Top Order,Right Hand,N/A,N/A,30 Lakhs,N/A,Uncapped Batters,UBA5
+Ankit Kumar,India,Uncapped,Batsman,Top Order,Right Hand,N/A,N/A,30 Lakhs,N/A,Uncapped Batters,UBA5
+Balasubramaniam Sachin,India,Uncapped,Batsman,Top Order,Left Hand,N/A,N/A,30 Lakhs,N/A,Uncapped Batters,UBA5
+Jay Jain,India,Uncapped,Batsman,Middle Order,Left Hand,N/A,N/A,30 Lakhs,N/A,Uncapped Batters,UBA5
+Kodimela Himateja,India,Uncapped,Batsman,Top Order,Left Hand,N/A,N/A,30 Lakhs,N/A,Uncapped Batters,UBA5
+Rahul Kumar,India,Uncapped,Batsman,Middle Order,Left Hand,N/A,N/A,30 Lakhs,N/A,Uncapped Batters,UBA5
+Shikhar Mohan,India,Uncapped,Batsman,Top Order,Left Hand,N/A,N/A,30 Lakhs,N/A,Uncapped Batters,UBA5
+Arjun Rajput,India,Uncapped,All-Rounder,Middle Order,Left Hand,Right Arm,Right Arm Off Spin,30 Lakhs,N/A,Uncapped All-Rounders,UAL5
+Karan Lal,India,Uncapped,All-Rounder,Middle Order,Right Hand,Right Arm,Right Arm Off Spin,30 Lakhs,N/A,Uncapped All-Rounders,UAL5
+M Hemanth Reddy,India,Uncapped,All-Rounder,Top Order,Right Hand,Right Arm,Right Arm Leg Spin,30 Lakhs,N/A,Uncapped All-Rounders,UAL5
+Md Kounain Quraishi,India,Uncapped,All-Rounder,Middle Order,Right Hand,Right Arm,Right Arm Off Spin,30 Lakhs,N/A,Uncapped All-Rounders,UAL5
+Nachiket Bhute,India,Uncapped,All-Rounder,Lower Order,Right Hand,Right Arm,Right Arm Medium Fast,30 Lakhs,N/A,Uncapped All-Rounders,UAL5
+Samant Jakhar,India,Uncapped,All-Rounder,Lower Order,Right Hand,Right Arm,Right Arm Medium Fast,30 Lakhs,N/A,Uncapped All-Rounders,UAL5
+Sukhdeep Singh Bajwa,India,Uncapped,All-Rounder,Lower Order,Right Hand,Right Arm,Right Arm Fast Medium,30 Lakhs,N/A,Uncapped All-Rounders,UAL5
+Vikalp Tiwari,India,Uncapped,All-Rounder,Lower Order,Left Hand,Left Arm,Left Arm Slow Orthodox,30 Lakhs,N/A,Uncapped All-Rounders,UAL5
+Harsh Raj,India,Uncapped,Bowler,N/A,Right Hand,Left Arm,Left Arm Fast,30 Lakhs,N/A,Uncapped Fast Bowlers,UFA5
+M Nidheesh,India,Uncapped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast,30 Lakhs,N/A,Uncapped Fast Bowlers,UFA5
+Navpreet Singh,India,Uncapped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast,30 Lakhs,N/A,Uncapped Fast Bowlers,UFA5
+Pranav Ragavendra,India,Uncapped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast,30 Lakhs,N/A,Uncapped Fast Bowlers,UFA5
+Raj Limbani,India,Uncapped,Bowler,N/A,Left Hand,Right Arm,Right Arm Fast,30 Lakhs,N/A,Uncapped Fast Bowlers,UFA5
+Rishabh Rajput,India,Uncapped,Bowler,N/A,Left Hand,Left Arm,Left Arm Fast,30 Lakhs,N/A,Uncapped Fast Bowlers,UFA5
+Safvan Patel,India,Uncapped,Bowler,N/A,Right Hand,Left Arm,Left Arm Medium Fast,30 Lakhs,N/A,Uncapped Fast Bowlers,UFA5
+Vivek Shelar,India,Uncapped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast,30 Lakhs,N/A,Uncapped Fast Bowlers,UFA5
+Jishan Adil,India,Uncapped,Bowler,N/A,Right Hand,Right Arm,Right Arm Leg Spin,30 Lakhs,N/A,Uncapped Spinners,USP5
+Khairullah Nikmal,Afghanistan,Uncapped,Bowler,N/A,Right Hand,Right Arm,Right Arm Leg Spin,30 Lakhs,N/A,Uncapped Spinners,USP5
+Mayur Patel,India,Uncapped,Bowler,N/A,Right Hand,Right Arm,Right Arm Leg Spin,30 Lakhs,N/A,Uncapped Spinners,USP5
+Ramesh Kumar,India,Uncapped,Bowler,N/A,Left Hand,Left Arm,Left Arm Slow Orthodox,30 Lakhs,N/A,Uncapped Spinners,USP5
+Tejpreet Singh,India,Uncapped,Bowler,N/A,Right Hand,Right Arm,Right Arm Leg Spin,30 Lakhs,N/A,Uncapped Spinners,USP5
+Dasun Shanaka,Sri Lanka,Capped,All-Rounder,Middle Order,Right Hand,Right Arm,Right Arm Medium Fast,75 Lakhs,RR,Capped All-Rounders,AL6
+Duan Jansen,South Africa,Capped,All-Rounder,Lower Order,Right Hand,Left Arm,Left Arm Fast Medium,1 Crore,MI,Capped All-Rounders,AL6
+Dunith Wellalage,Sri Lanka,Capped,All-Rounder,Lower Order,Left Hand,Left Arm,Left Arm Slow Orthodox,1 Crore,N/A,Capped All-Rounders,AL6
+Jayant Yadav,India,Capped,All-Rounder,Lower Order,Right Hand,Right Arm,Right Arm Off Spin,75 Lakhs,GT,Capped All-Rounders,AL6
+Mohammad Nabi,Afghanistan,Capped,All-Rounder,Middle Order,Right Hand,Right Arm,Right Arm Off Spin,1 Crore,MI,Capped All-Rounders,AL6
+Nathan Smith,New Zealand,Capped,All-Rounder,Lower Order,Right Hand,Right Arm,Right Arm Fast Medium,1 Crore,N/A,Capped All-Rounders,AL6
+Nikhil Chaudhary,Australia,Capped,All-Rounder,Middle Order,Right Hand,Right Arm,Right Arm Leg Spin,1 Crore,N/A,Capped All-Rounders,AL6
+Zak Foulkes,New Zealand,Capped,All-Rounder,Lower Order,Right Hand,Right Arm,Right Arm Fast Medium,1 Crore,CSK,Capped All-Rounders,AL6
+Blair Tickner,New Zealand,Capped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast Medium,1 Crore,N/A,Capped Fast Bowlers,FA6
+Dushmantha Chameera,Sri Lanka,Capped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast,1 Crore,DC,Capped Fast Bowlers,FA6
+Kuldeep Sen,India,Capped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast,75 Lakhs,RR,Capped Fast Bowlers,FA6
+Matthew Fisher,New Zealand,Capped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast Medium,1 Crore,N/A,Capped Fast Bowlers,FA6
+Nuwan Thushara,Sri Lanka,Capped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast Medium,75 Lakhs,RCB,Capped Fast Bowlers,FA6
+Shamar Joseph,West Indies,Capped,Bowler,N/A,Left Hand,Right Arm,Right Arm Fast,75 Lakhs,LSG,Capped Fast Bowlers,FA6
+Umesh Yadav,India,Capped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast Medium,1 Crore,GT,Capped Fast Bowlers,FA6
+Xavier Bartlett,Australia,Capped,Bowler,N/A,Right Hand,Right Arm,Right Arm Medium Fast,75 Lakhs,PBKS,Capped Fast Bowlers,FA6
+Adarsh Singh,India,Uncapped,Batsman,Top Order,Right Hand,N/A,N/A,30 Lakhs,N/A,Uncapped Batters,UBA6
+Anirudh Singh,India,Uncapped,Batsman,Middle Order,Right Hand,N/A,N/A,30 Lakhs,N/A,Uncapped Batters,UBA6
+Anmol Sharma,India,Uncapped,Batsman,Middle Order,Right Hand,N/A,N/A,30 Lakhs,N/A,Uncapped Batters,UBA6
+Parth Choudhary,India,Uncapped,Batsman,Middle Order,Right Hand,N/A,N/A,30 Lakhs,N/A,Uncapped Batters,UBA6
+Rohan Kunnummal,India,Uncapped,Batsman,Top Order,Right Hand,N/A,N/A,30 Lakhs,N/A,Uncapped Batters,UBA6
+Sachin Yadav,India,Uncapped,Batsman,Top Order,Left Hand,N/A,N/A,30 Lakhs,N/A,Uncapped Batters,UBA6
+Salman Nizar,India,Uncapped,Batsman,Middle Order,Left Hand,N/A,N/A,30 Lakhs,N/A,Uncapped Batters,UBA6
+Yajas Sharma,India,Uncapped,Batsman,Top Order,Right Hand,N/A,N/A,30 Lakhs,N/A,Uncapped Batters,UBA6
+Aman Bhadoriya,India,Uncapped,All-Rounder,Lower Order,Right Hand,Left Arm,Left Arm Slow Orthodox,30 Lakhs,N/A,Uncapped All-Rounders,UAL6
+Ayush Vartak,India,Uncapped,All-Rounder,Middle Order,Right Hand,Right Arm,Right Arm Medium Fast,30 Lakhs,N/A,Uncapped All-Rounders,UAL6
+Deepesh Devendran,India,Uncapped,All-Rounder,Middle Order,Right Hand,Right Arm,Right Arm Fast,30 Lakhs,N/A,Uncapped All-Rounders,UAL6
+Kartik Yadav,India,Uncapped,All-Rounder,Middle Order,Left Hand,Left Arm,Left Arm Slow Orthodox,30 Lakhs,N/A,Uncapped All-Rounders,UAL6
+Mohit Ulva,India,Uncapped,All-Rounder,Lower Order,Right Hand,Right Arm,Right Arm Medium Fast,30 Lakhs,N/A,Uncapped All-Rounders,UAL6
+R S Ambrish,India,Uncapped,All-Rounder,Lower Order,Left Hand,Right Arm,Right Arm Medium Fast,30 Lakhs,N/A,Uncapped All-Rounders,UAL6
+Tripuresh Singh,India,Uncapped,All-Rounder,Middle Order,Right Hand,Right Arm,Right Arm Medium Fast,30 Lakhs,N/A,Uncapped All-Rounders,UAL6
+Varun Bisht,India,Uncapped,All-Rounder,Middle Order,Right Hand,Right Arm,Right Arm Off Spin,30 Lakhs,N/A,Uncapped All-Rounders,UAL6
+Anshuman Hooda,India,Uncapped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast,30 Lakhs,N/A,Uncapped Fast Bowlers,UFA6
+Arbind Rai,India,Uncapped,Bowler,N/A,Right Hand,Right Arm,Right Arm Medium Fast,30 Lakhs,N/A,Uncapped Fast Bowlers,UFA6
+Atif Mushtaq,India,Uncapped,Bowler,N/A,Left Hand,Right Arm,Right Arm Fast,30 Lakhs,N/A,Uncapped Fast Bowlers,UFA6
+Ishant Bhardwaj,India,Uncapped,Bowler,N/A,Right Hand,Left Arm,Left Arm Fast,30 Lakhs,N/A,Uncapped Fast Bowlers,UFA6
+JJ Basson,South Africa,Uncapped,Bowler,N/A,Left Hand,Left Arm,Left Arm Fast,30 Lakhs,N/A,Uncapped Fast Bowlers,UFA6
+Sahil Bhaskar,India,Uncapped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast,30 Lakhs,N/A,Uncapped Fast Bowlers,UFA6
+Sayan Ghosh,India,Uncapped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast Medium,30 Lakhs,N/A,Uncapped Fast Bowlers,UFA6
+Tom Balkin,Australia,Uncapped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast,30 Lakhs,N/A,Uncapped Fast Bowlers,UFA6
+Chris Green,Australia,Capped,All-Rounder,Lower Order,Right Hand,Right Arm,Right Arm Off Spin,75 Lakhs,KKR,Capped All-Rounders,AL7
+Deepak Hooda,India,Capped,All-Rounder,Middle Order,Right Hand,Right Arm,Right Arm Off Spin,75 Lakhs,CSK,Capped All-Rounders,AL7
+Dian Forrester,South Africa,Capped,All-Rounder,Middle Order,Left Hand,Right Arm,Right Arm Medium Fast,75 Lakhs,CSK,Capped All-Rounders,AL7
+James Coles,England,Capped,All-Rounder,Middle Order,Right Hand,Left Arm,Left Arm Slow Orthodox,75 Lakhs,N/A,Capped All-Rounders,AL7
+Nqobani Mokoena,South Africa,Capped,All-Rounder,Lower Order,Right Hand,Right Arm,Right Arm Fast,75 Lakhs,N/A,Capped All-Rounders,AL7
+Roston Chase,West Indies,Capped,All-Rounder,Middle Order,Right Hand,Right Arm,Right Arm Off Spin,75 Lakhs,N/A,Capped All-Rounders,AL7
+Shamar Springer,West Indies,Capped,All-Rounder,Lower Order,Right Hand,Right Arm,Right Arm Fast Medium,75 Lakhs,N/A,Capped All-Rounders,AL7
+Will Sutherland,Australia,Capped,All-Rounder,Lower Order,Right Hand,Right Arm,Right Arm Fast,75 Lakhs,N/A,Capped All-Rounders,AL7
+Blessing Muzarabani,Zimbabwe,Capped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast,75 Lakhs,KKR,Capped Fast Bowlers,FA7
+Dilshan Madushanka,Sri Lanka,Capped,Bowler,N/A,Right Hand,Left Arm,Left Arm Fast,75 Lakhs,SRH,Capped Fast Bowlers,FA7
+Kwena Maphaka,South Africa,Capped,Bowler,N/A,Left Hand,Left Arm,Left Arm Fast,75 Lakhs,RR,Capped Fast Bowlers,FA7
+Lizaad Williams,South Africa,Capped,Bowler,N/A,Left Hand,Right Arm,Right Arm Fast,75 Lakhs,DC,Capped Fast Bowlers,FA7
+Matthew Potts,England,Capped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast Medium,75 Lakhs,N/A,Capped Fast Bowlers,FA7
+Reece Topley,England,Capped,Bowler,N/A,Right Hand,Left Arm,Left Arm Fast,75 Lakhs,MI,Capped Fast Bowlers,FA7
+Shivam Mavi,India,Capped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast Medium,75 Lakhs,SRH,Capped Fast Bowlers,FA7
+Umran Malik,India,Capped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast,75 Lakhs,KKR,Capped Fast Bowlers,FA7
+Dheeraj Kumar,India,Uncapped,Batsman,Middle Order,Right Hand,N/A,N/A,30 Lakhs,N/A,Uncapped Batters,UBA7
+Matthew de Villiers,South Africa,Uncapped,Batsman,Middle Order,Right Hand,N/A,N/A,30 Lakhs,N/A,Uncapped Batters,UBA7
+Musaif Ajaz,India,Uncapped,Batsman,Middle Order,Right Hand,N/A,N/A,30 Lakhs,N/A,Uncapped Batters,UBA7
+Rahul Raj Namala,India,Uncapped,Batsman,Middle Order,Right Hand,N/A,N/A,30 Lakhs,N/A,Uncapped Batters,UBA7
+S Sooraj Varma,India,Uncapped,Batsman,Middle Order,Right Hand,N/A,N/A,30 Lakhs,N/A,Uncapped Batters,UBA7
+Shubham Khajuria,India,Uncapped,Batsman,Top Order,Right Hand,N/A,N/A,30 Lakhs,N/A,Uncapped Batters,UBA7
+Sumeir Zaveri,India,Uncapped,Batsman,Middle Order,Right Hand,N/A,N/A,30 Lakhs,N/A,Uncapped Batters,UBA7
+Yash Bhatia,India,Uncapped,Batsman,Top Order,Right Hand,N/A,N/A,30 Lakhs,N/A,Uncapped Batters,UBA7
+Arjun Azad,India,Uncapped,All-Rounder,Top Order,Right Hand,Right Arm,Right Arm Leg Spin,30 Lakhs,N/A,Uncapped All-Rounders,UAL7
+Aryaman Singh,India,Uncapped,All-Rounder,Lower Order,Right Hand,Left Arm,Left Arm Slow Orthodox,30 Lakhs,N/A,Uncapped All-Rounders,UAL7
+Dev Lakra,India,Uncapped,All-Rounder,Middle Order,Right Hand,Right Arm,Right Arm Medium Fast,30 Lakhs,N/A,Uncapped All-Rounders,UAL7
+Maxwell Swaminathan,India,Uncapped,All-Rounder,Lower Order,Right Hand,Right Arm,Right Arm Off Spin,30 Lakhs,N/A,Uncapped All-Rounders,UAL7
+Pugazhendi Akash,India,Uncapped,All-Rounder,Top Order,Left Hand,Right Arm,Right Arm Off Spin,30 Lakhs,N/A,Uncapped All-Rounders,UAL7
+Ritik Tada,India,Uncapped,All-Rounder,Middle Order,Right Hand,Right Arm,Right Arm Medium Fast,30 Lakhs,N/A,Uncapped All-Rounders,UAL7
+Sunny Sandhu,India,Uncapped,All-Rounder,Middle Order,Right Hand,Right Arm,Right Arm Medium Fast,30 Lakhs,N/A,Uncapped All-Rounders,UAL7
+Yash Kadam,India,Uncapped,All-Rounder,Lower Order,Left Hand,Right Arm,Right Arm Off Spin,30 Lakhs,N/A,Uncapped All-Rounders,UAL7
+Ajay Yadav,India,Uncapped,Bowler,N/A,Left Hand,Right Arm,Right Arm Fast,30 Lakhs,N/A,Uncapped Fast Bowlers,UFA7
+Ganesh Suthar,India,Uncapped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast Medium,30 Lakhs,N/A,Uncapped Fast Bowlers,UFA7
+Jitender Rana,India,Uncapped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast,30 Lakhs,N/A,Uncapped Fast Bowlers,UFA7
+Lalit Yadav,India,Uncapped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast,30 Lakhs,N/A,Uncapped Fast Bowlers,UFA7
+Manit Jasrotia,India,Uncapped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast Medium,30 Lakhs,N/A,Uncapped Fast Bowlers,UFA7
+Parush Mandal,India,Uncapped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast,30 Lakhs,N/A,Uncapped Fast Bowlers,UFA7
+Rakshan Readdi,India,Uncapped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast,30 Lakhs,N/A,Uncapped Fast Bowlers,UFA7
+Vijay Kumar,India,Uncapped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast,30 Lakhs,N/A,Uncapped Fast Bowlers,UFA7
+Anshul Kamboj,India,Capped,All-Rounder,Lower Order,Right Hand,Right Arm,Right Arm Fast Medium,30 Lakhs,CSK,Capped All-Rounders,AL8
+Corbin Bosch,South Africa,Capped,All-Rounder,Lower Order,Right Hand,Right Arm,Right Arm Fast,30 Lakhs,MI,Capped All-Rounders,AL8
+Eathan Bosch,South Africa,Capped,All-Rounder,Lower Order,Right Hand,Right Arm,Right Arm Fast Medium,75 Lakhs,N/A,Capped All-Rounders,AL8
+Harsh Dubey,India,Capped,All-Rounder,Lower Order,Left Hand,Left Arm,Left Arm Slow Orthodox,30 Lakhs,SRH,Capped All-Rounders,AL8
+Jack Edwards,Australia,Capped,All-Rounder,Middle Order,Right Hand,Right Arm,Right Arm Medium Fast,50 Lakhs,SRH,Capped All-Rounders,AL8
+Jason Smith,South Africa,Capped,All-Rounder,Middle Order,Right Hand,Right Arm,Right Arm Medium Fast,75 Lakhs,N/A,Capped All-Rounders,AL8
+Naman Dhir,India,Capped,All-Rounder,Top Order,Right Hand,Right Arm,Right Arm Off Spin,30 Lakhs,MI,Capped All-Rounders,AL8
+Suryansh Shedge,India,Capped,All-Rounder,Middle Order,Right Hand,Right Arm,Right Arm Fast Medium,30 Lakhs,PBKS,Capped All-Rounders,AL8
+Ashok Sharma,India,Capped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast Medium,30 Lakhs,GT,Capped Fast Bowlers,FA8
+Auqib Nabi,India,Capped,Bowler,N/A,Right Hand,Right Arm,Right Arm Medium Fast,30 Lakhs,DC,Capped Fast Bowlers,FA8
+Eshan Malinga,Sri Lanka,Capped,Bowler,N/A,Left Hand,Right Arm,Right Arm Fast Medium,30 Lakhs,SRH,Capped Fast Bowlers,FA8
+Gurnoor Brar,India,Capped,Bowler,N/A,Left Hand,Right Arm,Right Arm Fast Medium,30 Lakhs,GT,Capped Fast Bowlers,FA8
+Prince Yadav,India,Capped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast Medium,30 Lakhs,LSG,Capped Fast Bowlers,FA8
+Yash Thakur,India,Capped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast Medium,30 Lakhs,PBKS,Capped Fast Bowlers,FA8
+Atit Sheth,India,Uncapped,All-Rounder,Lower Order,Right Hand,Right Arm,Right Arm Medium Fast,30 Lakhs,N/A,Uncapped All-Rounders,UAL8
+Chiragvir Dhindsa,India,Uncapped,All-Rounder,Middle Order,Right Hand,Right Arm,Right Arm Off Spin,30 Lakhs,N/A,Uncapped All-Rounders,UAL8
+Divyansh Joshi,India,Uncapped,All-Rounder,Top Order,Right Hand,Right Arm,Right Arm Fast Medium,30 Lakhs,N/A,Uncapped All-Rounders,UAL8
+Eden Apple Tom,India,Uncapped,All-Rounder,Lower Order,Right Hand,Right Arm,Right Arm Fast,30 Lakhs,N/A,Uncapped All-Rounders,UAL8
+Kartik Siddhu,India,Uncapped,All-Rounder,Middle Order,Right Hand,Right Arm,Right Arm Leg Spin,30 Lakhs,N/A,Uncapped All-Rounders,UAL8
+Madhav Singh Pathania,India,Uncapped,All-Rounder,Lower Order,Left Hand,Left Arm,Left Arm Slow Orthodox,30 Lakhs,N/A,Uncapped All-Rounders,UAL8
+R Rajkumar,India,Uncapped,All-Rounder,Lower Order,Right Hand,Right Arm,Right Arm Medium Fast,30 Lakhs,N/A,Uncapped All-Rounders,UAL8
+Sairaj Patil,India,Uncapped,All-Rounder,Lower Order,Right Hand,Right Arm,Right Arm Medium Fast,30 Lakhs,N/A,Uncapped All-Rounders,UAL8
+Gideon Peters,South Africa,Uncapped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast,30 Lakhs,N/A,Uncapped Fast Bowlers,UFA8
+Harsh Tanna,India,Uncapped,Bowler,N/A,Left Hand,Left Arm,Left Arm Fast,30 Lakhs,N/A,Uncapped Fast Bowlers,UFA8
+Irfan Umair,India,Uncapped,Bowler,N/A,Left Hand,Left Arm,Left Arm Medium Fast,30 Lakhs,N/A,Uncapped Fast Bowlers,UFA8
+Sayed Irfan Aftab,India,Uncapped,Bowler,N/A,Right Hand,Right Arm,Right Arm Fast,30 Lakhs,N/A,Uncapped Fast Bowlers,UFA8
+Sunil Kumar,India,Uncapped,Bowler,N/A,Right Hand,Left Arm,Left Arm Medium Fast,30 Lakhs,N/A,Uncapped Fast Bowlers,UFA8
+Aryan Pandey,India,Uncapped,All-Rounder,Middle Order,Right Hand,Right Arm,Right Arm Medium Fast,30 Lakhs,N/A,Uncapped All-Rounders,UAL9
+Ashwanth Valthapa,India,Uncapped,All-Rounder,Middle Order,Left Hand,Right Arm,Right Arm Off Spin,30 Lakhs,N/A,Uncapped All-Rounders,UAL9
+Harsh Tyagi,India,Uncapped,All-Rounder,Lower Order,Left Hand,Left Arm,Left Arm Slow Orthodox,30 Lakhs,N/A,Uncapped All-Rounders,UAL9
+Rajandeep Singh,India,Uncapped,All-Rounder,Middle Order,Right Hand,Right Arm,Right Arm Medium Fast,30 Lakhs,N/A,Uncapped All-Rounders,UAL9
+Sammar Gajjar,India,Uncapped,All-Rounder,Lower Order,Left Hand,Left Arm,Left Arm Slow Orthodox,30 Lakhs,N/A,Uncapped All-Rounders,UAL9
+Shubhang Hegde,India,Uncapped,All-Rounder,Middle Order,Left Hand,Left Arm,Left Arm Slow Orthodox,30 Lakhs,N/A,Uncapped All-Rounders,UAL9
+Vanshaj Sharma,India,Uncapped,All-Rounder,Lower Order,Left Hand,Left Arm,Left Arm Slow Orthodox,30 Lakhs,N/A,Uncapped All-Rounders,UAL9
+Yash Dabas,India,Uncapped,All-Rounder,Top Order,Right Hand,Right Arm,Right Arm Medium Fast,30 Lakhs,N/A,Uncapped All-Rounders,UAL9
+Ankit Dabas,India,Uncapped,All-Rounder,Middle Order,Right Hand,Right Arm,Right Arm Off Spin,30 Lakhs,N/A,Uncapped All-Rounders,UAL10
+Irfan ul-Haq,India,Uncapped,All-Rounder,Middle Order,Right Hand,Right Arm,Right Arm Medium Fast,30 Lakhs,N/A,Uncapped All-Rounders,UAL10
+Jitender Pal,India,Uncapped,All-Rounder,Lower Order,Right Hand,Right Arm,Right Arm Off Spin,30 Lakhs,N/A,Uncapped All-Rounders,UAL10
+Jonty Sidhu,India,Uncapped,All-Rounder,Middle Order,Left Hand,Right Arm,Right Arm Off Spin,30 Lakhs,N/A,Uncapped All-Rounders,UAL10
+Luckyraj Vaghela,India,Uncapped,All-Rounder,Middle Order,Right Hand,Right Arm,Right Arm Medium Fast,30 Lakhs,N/A,Uncapped All-Rounders,UAL10
+Mopada Ravikiran,India,Uncapped,All-Rounder,Middle Order,Right Hand,Right Arm,Right Arm Leg Spin,30 Lakhs,N/A,Uncapped All-Rounders,UAL10
+Rohit Kumar,India,Uncapped,All-Rounder,Lower Order,Right Hand,Right Arm,Right Arm Fast,30 Lakhs,N/A,Uncapped All-Rounders,UAL10
+Yash Rathod,India,Uncapped,All-Rounder,Middle Order,Left Hand,Right Arm,Right Arm Leg Spin,30 Lakhs,N/A,Uncapped All-Rounders,UAL10
+Pavan Shankar,India,Uncapped,All-Rounder,Lower Order,Right Hand,Right Arm,Right Arm Leg Spin,30 Lakhs,N/A,Uncapped All-Rounders,UAL11
+Rohan Rana,India,Uncapped,All-Rounder,Lower Order,Right Hand,Right Arm,Right Arm Medium Fast,30 Lakhs,N/A,Uncapped All-Rounders,UAL11
+Siddhant Bansal,India,Uncapped,All-Rounder,Lower Order,Right Hand,Left Arm,Left Arm Unorthodox,30 Lakhs,N/A,Uncapped All-Rounders,UAL11
+Sumit Sharma,India,Uncapped,All-Rounder,Lower Order,Right Hand,Right Arm,Right Arm Fast,30 Lakhs,N/A,Uncapped All-Rounders,UAL11
